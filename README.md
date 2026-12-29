@@ -34,14 +34,17 @@ Learning, exploring, and building things with code.
   <img src="https://skillicons.dev/icons?i=java,c,php,laravel,mysql,python,html,css,git,github,vscode" />
 </p>
 
-## GitHub Statistics
 
 
-<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=raisyahlatifahkadri-cloud&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="48%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raisyahlatifahkadri-cloud&layout=compact&theme=github_dark&hide_border=true" width="48%" />
+## GitHub Activity
+
+You can explore my repositories and contributions through my GitHub profile.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/raisyahlatifahkadri-cloud)
+
+
 
 </div>
 
