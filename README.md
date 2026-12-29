@@ -44,6 +44,17 @@ You can explore my repositories and contributions through my GitHub profile.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/raisyahlatifahkadri-cloud)
 
+## Featured Projects
+
+### 01. Laravel Marketplace
+
+A web-based marketplace application developed as part of an Informatics project.
+
+**Tech Stack:** Laravel, PHP, MySQL
+
+[View Repository](https://github.com/raisyahlatifahkadri-cloud/laravel-marketplace-)
+
+---
 
 
 </div>
