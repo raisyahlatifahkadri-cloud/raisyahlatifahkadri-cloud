@@ -59,7 +59,7 @@ A web-based marketplace application developed as part of an Informatics project.
 
 A desktop application for credit simulation and financing eligibility, built as a group case study project.
 
-Tech Stack: Java, Swing, MySQL, Maven
+**Tech Stack:** Java, Swing, MySQL, Maven
 
 [View Repository](https://github.com/raisyahlatifahkadri-cloud/SmartCredit)
 
