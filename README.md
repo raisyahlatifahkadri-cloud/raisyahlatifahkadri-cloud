@@ -1,6 +1,7 @@
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=180&section=header&text=Hi%20there%20👋&fontSize=32&fontColor=ffffff&fontAlignY=50" width="100%" />
+<img width="100%" height="180" alt="868631846912169043" src="https://github.com/user-attachments/assets/4eead51d-55d0-438b-8bb8-ed80cea879c1" />
+
 
 <div align="center">
 
