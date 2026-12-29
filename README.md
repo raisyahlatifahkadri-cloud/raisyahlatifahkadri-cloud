@@ -4,6 +4,13 @@
 
 # Heloow, I'm Raisyah! 
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=180&section=header&text=RAISYAH%20LATIFAH%20KADRI&fontSize=32&fontColor=ffffff&fontAlignY=50" width="100%" />
+
+</div>
+
+
 ### Informatics Student | Aspiring Software Developer
 
 Learning, exploring, and building things with code.
@@ -28,15 +35,20 @@ Learning, exploring, and building things with code.
 
 ## GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raisyahlatifahkadri-cloud&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-</p>
 
 <div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=raisyahlatifahkadri-cloud&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raisyahlatifahkadri-cloud&layout=compact&theme=github_dark&hide_border=true" width="48%" />
+
+</div>
+
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=180&section=header&text=RAISYAH%20LATIFAH%20KADRI&fontSize=32&fontColor=ffffff&fontAlignY=50" width="100%" />
+
+
 
 </div>
 
