@@ -53,7 +53,7 @@ A web-based marketplace application developed as part of an Informatics project.
 
 **Tech Stack:** Laravel, PHP, MySQL
 
-[View Repository](https://github.com/raisyahlatifahkadri-cloud/laravel-marketplace-)
+[View Repository](https://github.com/raisyahlatifahkadri-cloud/marketplace-laravel)
 
 ---
 
