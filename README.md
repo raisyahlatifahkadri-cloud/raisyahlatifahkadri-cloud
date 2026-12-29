@@ -23,7 +23,6 @@ Learning, exploring, and building things with code.
 
 ##  About Me
 
-- Informatics student at Universitas Negeri Padang.
 - Interested in software development and technology.
 - Currently learning Java, C, PHP, and Python.
 - Exploring web development and machine learning.
