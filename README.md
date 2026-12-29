@@ -34,6 +34,12 @@ Learning, exploring, and building things with code.
 
 <div align="center">
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=180&section=header&text=RAISYAH%20LATIFAH%20KADRI&fontSize=32&fontColor=ffffff&fontAlignY=50" width="100%" />
+
+</div>
+
 
 
 </div>
