@@ -1,16 +1,40 @@
 ## Hi there 👋
 
-<!--
-**raisyahlatifahkadri-cloud/raisyahlatifahkadri-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm Raisyah! 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Informatics Student | Aspiring Software Developer
+
+Learning, exploring, and building things with code.
+
+</div>
+
+---
+
+## ୨୧ About Me
+
+- Informatics student at Universitas Negeri Padang.
+- Interested in software development and technology.
+- Currently learning Java, C, PHP, and Python.
+- Exploring web development and machine learning.
+- Always curious to learn something new!
+
+## ୨୧ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,c,php,laravel,mysql,python,html,css,git,github,vscode" />
+</p>
+
+## ୨୧ GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=raisyahlatifahkadri-cloud&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
+</p>
+
+<div align="center">
+
+
+
+</div>
+
