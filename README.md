@@ -55,6 +55,13 @@ A web-based marketplace application developed as part of an Informatics project.
 [View Repository](https://github.com/raisyahlatifahkadri-cloud/marketplace-laravel)
 
 ---
+### 02. SmartCredit
+
+A desktop application for credit simulation and financing eligibility, built as a group case study project.
+
+Tech Stack: Java, Swing, MySQL, Maven
+
+[View Repository](https://github.com/raisyahlatifahkadri-cloud/SmartCredit)
 
 
 </div>
